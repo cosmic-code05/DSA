@@ -64,6 +64,7 @@ Each folder holds the solution for one problem. Some problems have solutions in 
 python solution.py
 ```
 
+
 **Java**
 ```bash
 javac Solution.java
@@ -89,4 +90,4 @@ If you spot a better approach or an optimization, feel free to open an issue or 
 
 ---
 
-⭐ If you find this repo useful, consider giving it a star!
+⭐ If you find this repo useful, consider giving it a star!!
